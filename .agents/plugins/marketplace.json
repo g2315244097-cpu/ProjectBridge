@@ -1,0 +1,1 @@
+{"name":"project-tools","interface":{"displayName":"项目接力"},"plugins":[{"name":"project-bridge","source":{"source":"local","path":"./plugins/project-bridge"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]}
