@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ProjectBridge · 项目接力",
+  "version": "0.2.0",
+  "description": "在选定的 ChatGPT 项目中新建对话或准备草稿。",
+  "permissions": [
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://chatgpt.com/*"
+  ],
+  "action": {
+    "default_title": "项目接力"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}

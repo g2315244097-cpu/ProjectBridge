@@ -1,18 +1,21 @@
-# ProjectBridge · 项目接力
+# ProjectBridge · 项目接力 0.2.0
 
-Prepare a focused handoff for a new ChatGPT project conversation. The local panel never submits messages.
+Experimental Chrome / Edge extension. Open a project in a fresh tab and prepare or send a single message. No API key, external analytics or background scanning. Not affiliated with OpenAI.
 
-## 本地使用
+## 试用
+将扩展文件放入独立文件夹，在 Chrome 或 Edge 的扩展管理页开启开发者模式，选择“加载已解压的扩展程序”，选中包含 manifest.json 的文件夹。先在相同浏览器登录 ChatGPT。点击扩展图标，填写项目标题和主页链接，可保存快捷方式。首次使用先测试“只填入草稿”。选择项目、填写正文后，点击“新建对话并发送一次”会直接提交，可能产生用量。返回面板查看结果。
 
-下载并用浏览器打开 index.html。填写目标项目和任务，可选填背景和输出形式。
+## 权限和限制
+仅申请 scripting 与 https://chatgpt.com/* 访问权。在用户操作后检查新标签页的可见表单及发送结果。快捷方式在扩展本地保存，正文不写入扩展存储；目标网站可能保存草稿或将消息展示给共享项目成员。不要输入敏感信息。依赖网页结构，页面改版、账户切换或未登录时可能失败。提交状态未知时先查看最近聊天。本扩展不自动重试，不直接控制桌面 App。原版 index.html 可独立使用。
 
-- 复制给桌面助手：把生成的指令粘贴给有项目操作能力的助手。仅需要项目名称。
-- 复制正文并打开项目：提供 ChatGPT 项目主页链接，在目标项目新聊天中粘贴并发送。浏览器可能要求剪贴板权限。
+## 测试
+node test.cjs 运行模拟检查。真实账户回归需用独立测试项目，核实目标项目、草稿保护、一次发送、刷新无重复消息和原聊天保留。
 
-## 可选插件
 
-在支持本地插件市场的受信任仓库中，保留 .agents/plugins/marketplace.json 和 plugins/project-bridge 的相对路径，刷新插件目录并安装 project-bridge。在聊天中说“项目接力”。已有市场请合并条目，避免覆盖。实际建聊依赖宿主提供的项目功能或登录后的浏览器交互。
+## 版本说明
 
-## 隐私
+0.2.0 Beta 新增浏览器扩展，仓库原有的桌面助手工作流仍是独立组件，版本号单独维护。使用 MIT 许可证。
 
-面板不读取历史对话。点击“记住”会将项目名称和链接保存在当前浏览器本地。请检查共享范围，避免传递敏感信息。插件不包含账号、令牌或预设私人项目。
+## Quick start
+
+Extract the archive. From Chrome or Edge extensions, enable developer mode and load the folder containing manifest.json. Sign in to ChatGPT in the same browser. Click the extension icon, enter the exact project title and its homepage URL, then add a task. Use draft mode first. The send button submits the message once. If confirmation is missing, check the project before retrying. Project members may see your message. No conversation history is imported.

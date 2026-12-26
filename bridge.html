@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>项目接力 · ProjectBridge</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f7f5;color:#173c38;font:16px/1.6 system-ui;margin:5vh auto;padding:20px;max-width:780px}
+main{padding:28px;background:white;border:1px solid #dce6e2;border-radius:20px}
+h1{font-size:28px;margin:0}small{color:#49716a}label{display:block;margin:18px 0 4px;font-weight:600}
+input,textarea,button,select{padding:12px;border:1px solid #bbd3cc;background:white;border-radius:10px;font:inherit;color:inherit}
+input,textarea,select{width:100%}textarea{resize:vertical}button{margin:8px 4px 4px 0;cursor:pointer}button:disabled{opacity:.5}
+#send{background:#086558;color:white}output{display:block;overflow-wrap:anywhere;margin:16px 0;color:#92370b}
+</style><main><h1>项目接力 <small>v0.2 · Beta</small></h1>
+<small>仅发送下方正文。请确认目标项目的共享范围。</small>
+<label for="projects">常用项目</label><select id="projects"></select>
+<label for="name">项目名称（与标题一致）</label><input id="name" autocomplete="off">
+<label for="url">项目主页链接</label><input id="url" placeholder="https://chatgpt.com/g/g-p-…/project" autocomplete="off">
+<button id="save">保存在本机</button><button id="remove">移除快捷方式</button>
+<label for="body">首条消息</label><textarea autocomplete="off" id="body" rows="7" placeholder="输入任务，按需粘贴背景。请去除隐私信息。"></textarea>
+<button id="send">新建对话并发送一次</button><button id="draft">只填入草稿</button>
+<output id="status" role="status"></output><button id="reset" hidden>开始另一项任务</button>
+<small>打开新的 ChatGPT 标签页。原对话保留，完成状态在本页查看。</small></main>
+<script src="core.js"></script><script src="bridge.js"></script></html>
