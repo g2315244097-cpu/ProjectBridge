@@ -1,0 +1,6 @@
+{
+  "$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name":"project-bridge",
+  "version":"1.0.0",
+  "description":"跨项目新建对话。在当前聊天中选择目标项目、整理交接摘要、预览并按需创建新聊天，返回可核对的链接。"
+}
